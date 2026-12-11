@@ -79,7 +79,7 @@ These charts use the same **2023–24 regular-season bench-majority cohort**: at
 ## Repository structure
 
 ```text
-assets/figures/     Recruiter-facing result charts
+assets/figures/     Result charts
 data/README.md      Manual source-data instructions and usage boundary
 notebooks/          Executed analysis narrative
 results/            Compact derived leaderboards
